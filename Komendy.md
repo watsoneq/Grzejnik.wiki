@@ -27,6 +27,8 @@ Komenda wysyła linki do wybranych utworów Mizo Music. Aby uzyskać utwór nale
 - "Monopolizm" -> `monopolizm`
 - "Piwo" -> `piwo`
 - "MDCC" -> `mdcc`
+- "Kij w dupsku" -> `kij`
+
 Wkrótce dodamy więcej utworów
 > [!note]
 > Bot posiada oryginalną licencję na wykorzystywanie komercyjne utworów Mizo Music
